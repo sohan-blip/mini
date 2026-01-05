@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="get.css">
+</head>
+
+<body>
+    <div class="nav">
+        <div class="logo">
+            <img src="https://play-lh.googleusercontent.com/kqP4B9UIuXclTrIEoVdvNqhybdVhgUzcZM0-A49DQ7cFKajUQVc5kCMedqgEXlwun0RO=w240-h480-rw"
+                alt="image">
+            <span>Service Name</span>
+        </div>
+        <div class="navbuttons">
+            <a id="toggle" class="atags" role="button" href="">Dark</a>
+            <a style="color: rgb(19, 91, 236);" id="btn1" class="atags" href="get.html">Contact</a>
+            <a id="btn2" class="atags" href="servicename.html">Home</a>
+            <a id="btn3" class="atags" href="pricing.html">Pricing</a>
+            <a class="loginbtn" href="Signup.html">Login</a>
+        </div>
+    </div>
+
+    <div class="content1">
+        <div class="c1t1">GET IN TOUCH</div>
+        <div class="c1t2">We'd love to hear from you</div>
+        <div class="c1t3">Whether you have a question about features, trials, pricing, need a demo, or <br> anything
+            else,
+            our team is ready to answer all your questions.</div>
+    </div>
+
+    <div class="content2">
+        <div class="fome">
+            <div class="headingFome">Send us a message</div>
+
+            <div class="fome1">
+                <div class="fome11">
+                    <label for="firstName">First Name</label><br>
+                    <input class="input1" type="text" name="firstName" id="firstName" placeholder="Jane">
+                </div>
+                <div class="fome12">
+                    <label for="lastName">Last Name</label><br>
+                    <input class="input1" type="text" name="lastName" id="lastName" placeholder="Doe">
+                </div>
+
+            </div>
+
+            <div class="fome2">
+                <label for="email">Email Address</label><br>
+                <input class="input2" type="email" name="email" id="email" placeholder="you@company.com">
+            </div>
+
+            <div class="fome3">
+                <label for="subject">Subject</label><br>
+                <select class="input2" id="subject">
+                    <option value="">General Inqury</option>
+                    <option value="">-----------</option>
+                </select>
+            </div>
+
+            <div class="fome4">
+                <label for="message">Message</label><br>
+                <textarea class="fome41" name="message" id="message" placeholder="How can we help you ?"></textarea>
+            </div>
+
+            <div class="fome5">
+                <input type="checkbox" name="privatePolicy" id="private">
+                <div><label for="privatePolicy">Private Policy</label><br>
+                    <span class="fome51">By selecting this, you agreeto out</span> <span class="fome52"> private
+                        policy</span>
+                </div>
+
+            </div>
+
+            <div class="fomebtn">
+                <button onclick="message()">Send Message</button>
+            </div>
+        </div>
+
+        <div class="contact">
+            <div class="contactinfo">Contact Information</div>
+
+            <div class="location">
+                <span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                </span>
+                <div><span class="darktext">Our Office</span><br>
+                    <span class="lighttext">123 Innovation Drive, Suite 400</span><br>
+                    <span class="ligttext">San Francisco, CA 94107</span>
+                </div>
+            </div>
+
+            <div class="location">
+                <span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        <path d="M2 6l10 7 10-7"></path>
+                    </svg>
+
+                </span>
+                <div><span class="darktext">Email</span><br>
+                    <span class="lighttext">support@servicename.com</span><br>
+                    <span class="ligttext">sales@servicename.com</span>
+                </div>
+            </div>
+
+            <div class="location">
+                <span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.85.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                </span>
+                <div><span class="darktext">Phone</span><br>
+                    <span class="lighttext">+1 (555) 123-4567</span><br>
+                    <span class="ligttext">Mon-Fri 9am to 6pm PST</span>
+                </div>
+            </div>
+
+
+            <hr class="line">
+
+            <div class="contact2">
+                <div class="text1c2">Frequently Asked</div>
+                <div class="darktext">What is the typical response time? <br>
+                    <span class="lighttext">We usually respond within 24 hours on business days.</span>
+                </div>
+
+                <div class="darktext">Do you offer live chat? <br>
+                    <span class="lighttext">Yes, available for Enterprise plans from 9 AM - 5PM PST.</span>
+                </div>
+
+                <div class="img"><img src="Screenshot 2025-12-31 162055.png" alt="image"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content4">
+        <div class="c4Heading">Ready to get started?</div>
+
+        <div class="c4Sub">
+            Join thousands of teams who have already streamlined their workflow. Start your bfr <br> 14-day free trial
+            today.
+        </div>
+
+        <button id="btn6" class="c4Button">Start Free Trail</button>
+
+        <div class="superSub">No credit card required</div>
+
+    </div>
+
+    <div class="footer">
+        <div class="footers">
+            <div class="footer1">
+                <div class="footerLogo"><img
+                        src="https://play-lh.googleusercontent.com/kqP4B9UIuXclTrIEoVdvNqhybdVhgUzcZM0-A49DQ7cFKajUQVc5kCMedqgEXlwun0RO=w240-h480-rw"
+                        alt="image"> <span>Service Name</span>
+                </div>
+                <div class="logoText">Making work simpler for teams everywhere. The <br> best platform to manage your
+                    tasks
+                    and projects <br> efficiently.</div>
+                <div class="svgs"><svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="12" fill="white" />
+                        <rect x="4" y="7" width="16" height="10" rx="2" fill="none" stroke="grey" stroke-width="1.8" />
+                        <path d="M4 9l8 5 8-5" stroke="grey" stroke-width="1.8" fill="none" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Circle white background -->
+                        <circle cx="12" cy="12" r="12" fill="white" />
+                        <!-- Globe outer circle -->
+                        <circle cx="12" cy="12" r="9.5" fill="none" stroke="grey" stroke-width="2" />
+                        <!-- Longitude line -->
+                        <ellipse cx="12" cy="12" rx="4.5" ry="9.5" fill="none" stroke="grey" stroke-width="2" />
+                        <!-- Latitude lines -->
+                        <path d="M4 12h16M6 8h12M6 16h12" stroke="grey" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="footer2">
+                <li style="color: black;">Product</li>
+                <li>Features</li>
+                <li>Pricing</li>
+                <li>Integrations</li>
+                <li>Updates</li>
+            </div>
+
+            <div class="footer2">
+                <li style="color: black;">Company</li>
+                <li>About Us</li>
+                <li>Careers</li>
+                <li>Blog</li>
+                <li>Contact</li>
+            </div>
+
+            <div class="footer2">
+                <li style="color: black;">Legal</li>
+                <li>Privacy Policy</li>
+                <li>Terms of Service</li>
+                <li>Cookie Policy</li>
+            </div>
+        </div>
+        <div class="footer2">
+            <hr>
+            <div class="footerSub">
+                <div><span>&copy; 2023 Service Name. Allrights reserved.</span></div>
+                <div><span class="dot2"><svg width="6" height="6" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" fill="green" />
+                        </svg>
+                    </span> <span> Allsystems operational</span></div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        function message() {
+            let fn = document.getElementById("firstName").value;
+            let ln = document.getElementById("lastName").value;
+            let email = document.getElementById("email").value;
+
+            if ((fn === "")) {
+                alert("enter valid first name");
+                return;
+            }
+
+            if ((ln === "")) {
+                alert("enter valid last name");
+                return;
+            }
+
+            if ((email === "") || (!email.includes("@") || !email.includes("."))) {
+                alert("enter valid email");
+                return;
+            }
+
+            alert("Message sent successfully!");
+        }
+
+        let toggle = document.getElementById("toggle");
+        let body = document.body;
+
+        if (localStorage.getItem("theme") === "dark") {
+                document.body.classList.add("dark");
+            }
+
+        document.body.classList.toggle("dark");
+
+        if (document.body.classList.contains("dark")) {
+            localStorage.setItem("theme", "dark");
+        }
+        else {
+            localStorage.setItem("theme", "light");
+        }
+
+        if (localStorage.getItem ("theme") === "dark") {
+            document.body.classList.add("dark");
+            toggle.innerText = "Light";
+        }
+        else {
+            document.body.classList.remove("dark");
+            toggle.innerText = "Dark";
+        }
+
+        toggle.addEventListener("click", function (event) {
+            event.preventDefault();
+            body.classList.toggle("dark");
+
+            if (body.classList.contains("dark")) {
+                toggle.innerText = "Light";
+            }
+            else {
+                toggle.innerText = "Dark";
+            }
+        });
+
+    </script>
+</body>
+
+</html>

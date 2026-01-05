@@ -1,0 +1,333 @@
+$Blue: rgb(19, 91, 236);
+$textDark: #333333;
+$textLight: #666666;
+$bgLight: #f4f7f6;
+$borderRadius: 8px;
+$paddingStandard: 24px;
+$black: #000;
+$white: #fff;
+
+.nav {
+  display: flex;
+  padding: 1rem;
+  justify-content: space-between;
+  box-shadow: rgba(27, 31, 35, 0.04) 0px 1px 0px,
+    rgba(255, 255, 255, 0.25) 0px 1px 0px inset;
+  .logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    img {
+      height: 30px;
+      width: 30px;
+      border-radius: $borderRadius;
+    }
+    span {
+      font-size: 18px;
+      font-weight: 600;
+    }
+  }
+  .navbuttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    .loginbtn {
+      border: 1px solid $Blue;
+      padding: 5px 10px;
+      background-color: $Blue;
+      text-decoration: none;
+      color: $white;
+      border-radius: $borderRadius;
+    }
+
+    .atags {
+      color: $black;
+      text-decoration: none;
+    }
+  }
+}
+
+.content1 {
+    display: flex;
+    flex-direction: column;
+    gap : 20px;
+    padding: 50px;
+    .heading {
+        font-size: 40px;
+        font-weight: 800;
+        text-align: center;
+    }
+
+    .caption {
+        text-align: center;
+    }
+
+    .togglebtn {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+        .discount {
+            color: $Blue;
+            background-color: #89b9ed;
+            border-radius: 20px;
+            box-sizing: border-box;
+            padding: 0 10px;
+        }
+    }
+
+}
+
+.containers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    padding: 3rem 3rem;  
+    align-items: center;
+    
+    .container {
+        padding: 1rem;
+        display: flex;
+        width: 330px;
+        height: 500px;
+        flex-direction: column;
+        gap: 20px;
+        border: 1px solid rgba(128, 128, 128, 0.47);
+        border-radius: $borderRadius;
+        transition: transform 0.4s ease-out;
+        .Cheading {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .price {
+            .amount {
+                font-size: 40px;
+            }
+            .duration {
+                color: $textLight;
+            }
+        }
+        .aboutMembership {
+            font-size: 13px;
+            color: $textLight;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .subscribebtn {
+            height: 40px;
+            width: 300px;
+            background-color: $white;
+            border-radius: $borderRadius;
+            border: 1px solid rgba(128, 128, 128, 0.582);
+        }
+    }
+}
+
+:hover.container {
+    transform: scale(1.05);
+    transition: transform 0.4s ease-in-out;
+    border: 2px solid $Blue;
+
+    :hover.subscribebtn {
+        background-color: $Blue;
+        transform: scale(1.05);
+        transition: 0.3s;
+    }
+}
+
+.content2 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: $bgLight;
+    padding: 50px;
+    .headingC2 {
+        font-size: 30px;
+        font-weight: 800;
+        text-align: center;
+
+    }
+
+    .contents {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        .box {
+            width: 500px;
+            .boxcontent1 {
+                font-size: 20px;
+                font-weight: 600;
+            }
+
+            .boxcontent2 {
+                color: $textLight;
+                display: flex;
+                flex-wrap: wrap;
+            }
+        }
+    }
+}
+
+.content4 {
+  background-color: $Blue;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  padding: 50px;
+  .c4Heading {
+    font-size: 40px;
+    font-weight: 600;
+    color: $white;
+    text-align: center;
+  }
+
+  .c4Sub {
+    color: $white;
+    text-align: center;
+  }
+
+  .c4Button {
+    background-color: $white;
+    color: $Blue;
+    height: 40px;
+    width: 150px;
+    border-radius: $borderRadius;
+    border: none;
+  }
+
+  .superSub {
+    color: $white;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .linear {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+}
+
+.footer {
+  padding: 20px;
+  .footers {
+    width: 85%;
+    padding: 0 0 10px 0;
+    display: flex;
+    justify-content: space-between;
+    .footer1 {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .footerLogo {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        img {
+          height: 30px;
+          width: 30px;
+        }
+      }
+
+      .logoText {
+        color: $textLight;
+        font-size: 12px;
+      }
+    }
+
+    .footer2 {
+      color: $textLight;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+
+  .footer2 {
+    .footerSub {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 0 0 0;
+      align-items: center;
+      div {
+        color: $textLight;
+        font-size: 12px;
+
+        span {
+          color: $textLight;
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}
+
+body.dark {
+  background-color: #000;
+  color: #fff;
+}
+
+body.dark .nav .atags {
+  color: #fff !important;
+}
+
+body.dark .footer .footer2 li {
+  color: #fff !important;
+}
+
+body.dark .content2 {
+  background-color: #414141 !important;
+}
+
+@media (max-width : 576px) {
+    .containers {
+        flex-direction: column;
+    }
+
+    .footers {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-left: 50px;
+
+        .footer2 {
+            align-items: center;
+            justify-content: center;
+        }
+
+        li {
+            text-align: center;
+        }
+
+        .footerSub {
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+    }
+    .nav .logo img {
+    height: 20px;
+    width: 20px;
+  }
+
+  .nav .logo span {
+    font-size: 15px;
+  }
+
+  .nav .navbuttons .atags {
+    font-size: 13px;
+  }
+
+  .nav .loginbtn {
+    height: 30px;
+    font-size: 13px;
+  }
+}
